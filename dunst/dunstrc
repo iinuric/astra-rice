@@ -1,0 +1,35 @@
+[global]
+    width = 320
+    height = 110
+    offset = 12x12
+    origin = top-right
+    notification_limit = 5
+    frame_width = 1
+    frame_color = "#dfe3e8"
+    separator_color = frame
+    font = Inter 10
+    corner_radius = 9
+    background = "#ffffff"
+    foreground = "#4b535d"
+    padding = 12
+    horizontal_padding = 12
+    progress_bar = true
+    icon_position = left
+    min_icon_size = 24
+    max_icon_size = 48
+
+[urgency_low]
+    background = "#ffffff"
+    foreground = "#68717c"
+    timeout = 4
+
+[urgency_normal]
+    background = "#ffffff"
+    foreground = "#4b535d"
+    timeout = 6
+
+[urgency_critical]
+    background = "#fffafa"
+    foreground = "#9d5555"
+    frame_color = "#d9aaaa"
+    timeout = 0
