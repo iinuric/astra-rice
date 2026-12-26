@@ -2,6 +2,14 @@
 -- Merge this into your existing ~/.config/hypr/hyprland.lua.
 -- Do not replace a working full configuration with this theme layer.
 
+-- Follow Zei's automatic monitor scaling approach.
+hl.monitor({
+    output = "eDP-1",
+    mode = "preferred",
+    position = "auto",
+    scale = "auto",
+})
+
 hl.config({
     general = {
         gaps_in = 4,
