@@ -11,7 +11,7 @@
   "modules-center": ["clock"],
   "modules-right": ["cpu", "memory", "pulseaudio", "network", "battery", "tray"],
 
-  "custom/identity": {"format": "iinuric", "tooltip": false},
+  "custom/identity": {"exec": "echo iinuric", "interval": "once", "format": "{}", "tooltip": false},
   "custom/launcher": {"format": "◈", "tooltip": false, "on-click": "rofi -show drun"},
   "custom/sigil": {
     "exec": "bash $HOME/.config/waybar/scripts/astra-diamond.sh",
