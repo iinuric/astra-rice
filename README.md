@@ -12,7 +12,7 @@ Astra is a calm, light-coloured desktop configuration for Hyprland. It uses a re
 ## Design
 
 - Pure light palette: white, off-white, silver and cool grey.
-- Compact Waybar with workspace, clock and system indicators.
+- Compact Waybar with an original animated diamond emblem.
 - Minimal Kitty terminal styling.
 - Simple Dunst notifications.
 - Rofi launcher theme.
@@ -24,7 +24,7 @@ Astra is a calm, light-coloured desktop configuration for Hyprland. It uses a re
 | Component | Configuration |
 | --- | --- |
 | Window manager | Hyprland Lua theme fragment (0.57+) |
-| Bar | Waybar |
+| Bar | Waybar with CPU-aware animated emblem |
 | Terminal | Kitty |
 | Notifications | Dunst |
 | Launcher | Rofi (Wayland) |
@@ -40,7 +40,8 @@ Astra is a calm, light-coloured desktop configuration for Hyprland. It uses a re
 │   └── hyprlock.conf
 ├── waybar/
 │   ├── config.jsonc
-│   └── style.css
+│   ├── style.css
+│   └── scripts/astra-diamond.sh
 ├── kitty/kitty.conf
 ├── dunst/dunstrc
 ├── rofi/config.rasi
@@ -51,9 +52,13 @@ Astra is a calm, light-coloured desktop configuration for Hyprland. It uses a re
 
 Astra does not include an automatic installer. Back up your current files before copying anything. The Hyprland Lua file is a **theme fragment**, not a complete replacement configuration: merge its `hl.config()` and keybind sections into your existing `~/.config/hypr/hyprland.lua`.
 
-Hyprland 0.57+ uses Lua configuration; it no longer loads the old `hyprland.conf` file. The included `hyprland.conf` is retained only as a reference for older installations and is not the configuration to use on current releases.
+Hyprland 0.57+ uses Lua configuration; it no longer loads the old `hyprland.conf` file. The included `hyprland.conf` is retained only as a reference for older releases.
 
-Copy the Waybar files to `~/.config/waybar/`, Kitty to `~/.config/kitty/kitty.conf`, Dunst to `~/.config/dunst/dunstrc`, Rofi to `~/.config/rofi/config.rasi`, and Hyprlock to `~/.config/hypr/hyprlock.conf` as needed. Do not install packages automatically; install only the components you use.
+Copy the **contents** of the `waybar/` directory to `~/.config/waybar/`, keeping the `scripts/` subdirectory in place. This is required for the animated emblem. Copy Kitty to `~/.config/kitty/kitty.conf`, Dunst to `~/.config/dunst/dunstrc`, Rofi to `~/.config/rofi/config.rasi`, and Hyprlock to `~/.config/hypr/hyprlock.conf` as needed. Do not install packages automatically; install only the components you use.
+
+## Animated Waybar emblem
+
+The `custom/sigil` module runs `waybar/scripts/astra-diamond.sh`. It cycles through original diamond glyphs and changes its pace based on CPU activity. The animation uses Bash and standard Linux process statistics; no special font or external animation service is required.
 
 ## Customisation
 
