@@ -1,0 +1,51 @@
+configuration {
+    modi: "drun,run";
+    show-icons: true;
+    font: "Inter 11";
+    display-drun: "Apps";
+    drun-display-format: "{name}";
+}
+
+* {
+    bg: #ffffff;
+    fg: #4b535d;
+    muted: #8b949e;
+    border: #e3e6ea;
+    selected: #edf0f3;
+}
+
+window {
+    width: 520px;
+    border: 1px;
+    border-color: @border;
+    border-radius: 12px;
+    background-color: @bg;
+    padding: 16px;
+}
+
+mainbox { background-color: transparent; }
+inputbar {
+    background-color: #f5f6f8;
+    border-radius: 8px;
+    padding: 10px;
+    children: [prompt, entry];
+}
+prompt { text-color: @muted; }
+entry { text-color: @fg; }
+listview {
+    lines: 6;
+    columns: 1;
+    fixed-height: true;
+    spacing: 4px;
+    margin: 12px 0 0;
+}
+element {
+    padding: 9px;
+    border-radius: 7px;
+    background-color: transparent;
+}
+element selected {
+    background-color: @selected;
+    text-color: @fg;
+}
+element-text { text-color: inherit; }
