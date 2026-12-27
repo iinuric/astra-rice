@@ -1,4 +1,4 @@
--- ASTRA — Hyprland 0.57+ Lua configuration starter
+-- ASTRA — Hyprland 0.57.0 Lua configuration starter
 -- Merge this into your existing ~/.config/hypr/hyprland.lua.
 -- Do not replace a working full configuration with this theme layer.
 
@@ -124,3 +124,8 @@ hl.bind("XF86AudioPrev", hl.dsp.exec_cmd("playerctl previous"))
 
 -- Zei source config also mapped Super+quote to the browser.
 hl.bind("SUPER + quotedbl", hl.dsp.exec_cmd("flatpak run com.brave.Browser"))
+
+
+-- Extra Hyprland 0.57.0 Lua-native shortcuts
+hl.bind("SUPER + L", hl.dsp.exec_cmd("hyprlock"), { description = "Lock screen" })
+hl.bind("SUPER + TAB", hl.dsp.window.cycle_next(), { description = "Focus next window" })
