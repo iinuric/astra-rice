@@ -2,7 +2,7 @@
 
 ## Hyprland compatibility
 
-This rice targets **Hyprland 0.57.0** and uses its Lua configuration API. Use `hypr/hyprland.lua` as the Hyprland configuration source; the legacy `hyprland.conf` format is not used by Hyprland 0.57.0.
+This rice targets **Hyprland 0.57.2** and uses its Lua configuration API. Use `hypr/hyprland.lua` as the Hyprland configuration source; the legacy `hyprland.conf` format is retained only as a reference for older releases.
 
 <p align="center">
   <strong>A lightweight, minimalist Hyprland rice.</strong><br>
@@ -61,6 +61,30 @@ Astra is a calm, light-coloured desktop configuration for Hyprland. It uses a re
 ├── rofi/config.rasi
 └── wallpapers/README.md
 ```
+
+## Keybindings
+
+| Shortcut | Action |
+|---|---|
+| Super + Enter | Kitty terminal |
+| Super + D | Rofi application launcher |
+| Super + Space | Wofi application launcher (optional) |
+| Super + E / O | Dolphin file manager |
+| Super + B | Brave browser (Flatpak) |
+| Super + Q / C | Close focused window |
+| Super + F | Toggle fullscreen |
+| Super + V | Toggle floating |
+| Super + P | Toggle pseudo-tile |
+| Super + J | Toggle split |
+| Super + Arrow keys | Move focus |
+| Super + 1–0 | Switch workspaces 1–10 |
+| Super + Shift + 1–0 | Move window to workspaces 1–10 |
+| Super + S / Shift + S | Toggle / move window to special workspace |
+| Super + L | Lock screen |
+| Super + Tab | Focus next window |
+| Super + M | Exit Hyprland |
+
+Laptop volume, microphone mute, brightness, media, and mouse-drag/resize bindings are also included. Optional actions require their corresponding utilities.
 
 ## Installation and safety
 
