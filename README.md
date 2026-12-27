@@ -50,6 +50,7 @@ Astra is a calm, light-coloured desktop configuration for Hyprland. It uses a re
 ├── gtk-4.0/settings.ini
 ├── hypr/
 │   ├── hyprland.lua
+│   ├── keybindings.lua
 │   ├── hyprland.conf   # legacy syntax for older Hyprland releases
 │   └── hyprlock.conf
 ├── waybar/
@@ -67,11 +68,11 @@ Astra is a calm, light-coloured desktop configuration for Hyprland. It uses a re
 | Shortcut | Action |
 |---|---|
 | Super + Enter | Kitty terminal |
-| Super + D | Rofi application launcher |
-| Super + Space | Wofi application launcher (optional) |
-| Super + E / O | Dolphin file manager |
+| Super + D | Fuzzel application launcher |
+
+| Super + E | Dolphin file manager |
 | Super + B | Brave browser (Flatpak) |
-| Super + Q / C | Close focused window |
+| Super + Q | Close focused window |
 | Super + F | Toggle fullscreen |
 | Super + V | Toggle floating |
 | Super + P | Toggle pseudo-tile |
@@ -81,14 +82,13 @@ Astra is a calm, light-coloured desktop configuration for Hyprland. It uses a re
 | Super + Shift + 1–0 | Move window to workspaces 1–10 |
 | Super + S / Shift + S | Toggle / move window to special workspace |
 | Super + L | Lock screen |
-| Super + Tab | Focus next window |
 | Super + M | Exit Hyprland |
 
 Laptop volume, microphone mute, brightness, media, and mouse-drag/resize bindings are also included. Optional actions require their corresponding utilities.
 
 ## Installation and safety
 
-Astra does not include an automatic installer. Back up your current files before copying anything. The Hyprland Lua file is a **theme fragment**, not a complete replacement configuration: merge its `hl.config()` and keybind sections into your existing `~/.config/hypr/hyprland.lua`.
+Astra does not include an automatic installer. Back up your current files before copying anything. Copy `hypr/keybindings.lua` to `~/.config/hypr/keybindings.lua`, then merge the theme settings from `hypr/hyprland.lua` into your existing `~/.config/hypr/hyprland.lua`. The Lua file loads the separate module with `require("keybindings")`. Remove or disable older duplicate binds in your main config. The theme file is not a complete replacement configuration.
 
 Hyprland 0.57+ uses Lua configuration; it no longer loads the old `hyprland.conf` file. The included `hyprland.conf` is retained only as a reference for older releases.
 
