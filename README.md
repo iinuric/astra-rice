@@ -1,5 +1,9 @@
 # ASTRA
 
+## Hyprland compatibility
+
+This rice targets **Hyprland 0.57.0** and uses its Lua configuration API. Use `hypr/hyprland.lua` as the Hyprland configuration source; the legacy `hyprland.conf` format is not used by Hyprland 0.57.0.
+
 <p align="center">
   <strong>A lightweight, minimalist Hyprland rice.</strong><br>
   Clean whites · Soft greys · Custom Waybar · No unnecessary clutter
